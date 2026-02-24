@@ -127,3 +127,35 @@ bun run format
 **License**
 
 MIT — do whatever you want with it.
+
+## Screenshots
+
+<details>
+<summary>📸 Application Screenshots</summary>
+
+### Dashboard Overview
+<p align="center">
+  <img src="docs/screenshots/dashboard.png" alt="ClawWatch Dashboard" width="680" />
+</p>
+
+### Agents
+<p align="center">
+  <img src="docs/screenshots/agents.png" alt="Agents View" width="680" />
+</p>
+
+### Events
+<p align="center">
+  <img src="docs/screenshots/events.png" alt="Events Feed" width="680" />
+</p>
+
+### Alerts
+<p align="center">
+  <img src="docs/screenshots/alerts.png" alt="Alerting" width="680" />
+</p>
+
+### Settings
+<p align="center">
+  <img src="docs/screenshots/settings.png" alt="Settings" width="680" />
+</p>
+
+</details>
